@@ -1,0 +1,10 @@
+.main{
+    background-color: lightblue;
+    border:1px solid black;
+    height:300px;
+    width: 100%;
+}
+.myimg{
+    height:150px;
+    width:400px;
+}

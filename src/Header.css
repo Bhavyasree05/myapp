@@ -1,0 +1,11 @@
+.header{
+    background-color: aqua;
+    border: 1px solid black;
+    height: 200px;
+    width: 100%
+}
+.img1{
+    border-radius: 50%;
+    height:100px;
+    width:150px;
+}
